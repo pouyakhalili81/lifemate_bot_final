@@ -1,0 +1,7 @@
+pytz
+requests
+openpyxl
+deep-translator
+pyTelegramBotAPI
+persiantools
+mysql-connector-python
