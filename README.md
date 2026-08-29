@@ -1,46 +1,75 @@
-# 📌 Telegram Productivity Bot
+# 🤖 LifeMate Telegram Bot
 
-ربات تلگرامی مدیریت اهداف، یادآورها، برنامه روزانه و دریافت پیام‌های انگیزشی ✨  
-این ربات به کاربران کمک می‌کند بهره‌وری خود را افزایش دهند، اهدافشان را پیگیری کنند و از هوش مصنوعی مشاوره بگیرند.
+LifeMate is a Telegram productivity bot built with Python and MySQL. It helps users manage goals, daily plans, reminders, habits, and personal progress through Telegram.
 
----
+## ✨ Features
 
-## 🚀 امکانات
+* 🎯 Goal management
+* 📅 Daily planning
+* ⏰ Reminders
+* 🔥 Habit tracking
+* ⭐ User scoring system
+* 💬 Motivational messages
+* 🌐 Multi-language support
 
-### 🎯 اهداف
-- ثبت، حذف، ویرایش اهداف
-- نمایش اهداف (همه، انجام‌شده، انجام‌نشده، پاک‌شده)
-- مشاهده نتایج و امتیازات
+## 🛠️ Technologies
 
-### ⏰ یادآورها
-- ثبت، حذف، ویرایش یادآورها
-- نمایش یادآورها (همه، انجام‌شده، انجام‌نشده، حذف‌شده)
+* Python
+* pyTelegramBotAPI (Telebot)
+* MySQL
 
-### 📅 برنامه روزانه
-- ثبت، حذف، ویرایش برنامه روزانه
-- نمایش برنامه‌های روزانه (انجام‌شده، انجام‌نشده، حذف‌شده)
+## 📁 Project Structure
 
-### 👤 مدیریت حساب
-- افزودن اطلاعات کاربر (شماره تماس، جنسیت، شهر زندگی)
-- نمایش، حذف و ویرایش اطلاعات
+```text
+├── main.py
+├── DDL.py
+├── DML.py
+├── DQL.py
+├── translate.py
+├── Requirements.txt
+└── README.md
+```
 
-### 💡 پیام‌های انگیزشی
-- فعال‌سازی / غیرفعال‌سازی
-- تغییر زمان ارسال پیام‌ها
+* `main.py` - Main Telegram bot logic
+* `DDL.py` - Database structure and table creation
+* `DML.py` - Database insert, update, and delete operations
+* `DQL.py` - Database queries
+* `translate.py` - Translation-related functions
+* `Requirements.txt` - Python dependencies
 
-### 🤖 مشاوره با هوش مصنوعی
-- پرسیدن سوال و دریافت پاسخ هوشمند
+## ⚙️ Installation & Usage
 
-### 📩 ارتباط با ما
-- ارسال پیام مستقیم به ادمین
+### 1. Clone the repository
 
-### 🔗 معرفی دیگران
-- تولید لینک دعوت اختصاصی برای هر کاربر
+```bash
+git clone https://github.com/pouyakhalili81/lifemate_bot_final.git
+cd lifemate_bot_final
+```
 
----
+### 2. Install dependencies
 
-##
+```bash
+pip install -r Requirements.txt
+```
 
----
+### 3. Configure the bot
 
-## ⚙️ نصب و اجرا
+Set your Telegram Bot Token and MySQL database credentials in the project configuration.
+
+### 4. Run the bot
+
+```bash
+python main.py
+```
+
+## 🗄️ Database
+
+LifeMate uses MySQL for storing user data, goals, tasks, habits, and related information.
+
+Make sure MySQL is running and the required database is configured before starting the bot.
+
+## 👨‍💻 Author
+
+**Pouya Khalili**
+
+GitHub: https://github.com/pouyakhalili81
